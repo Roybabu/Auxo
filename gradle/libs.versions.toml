@@ -33,7 +33,7 @@ codeScanner = "16.1.0"
 
 # Testing
 junit = "4.13.2"
-robolectric = "4.17"
+robolectric = "4.18.1"
 androidxTestCore = "1.7.0"
 androidxTestExtJunit = "1.3.0"
 androidxTestRunner = "1.7.0"
